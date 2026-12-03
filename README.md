@@ -22,6 +22,12 @@
 
 **OmniGround** improves temporal grounding in omni-modal language models. The model's internal attention often localizes an event more accurately than its generated timestamps: a **temporal generation gap**. We introduce **Temporal Attention-Consistency Grounding (TACG)** to align internal temporal attention, predicted timestamps, and ground-truth intervals during post-training.
 
+<p align="center">
+  <a href="assets/figures/overview.pdf"><img src="assets/figures/overview.png" alt="OmniGround overview" width="100%"></a>
+</p>
+
+*OmniGround closes the temporal generation gap while preserving a general-purpose omni-modal interface.*
+
 ### Highlights
 
 - **Attention as temporal evidence:** use the model's internal audio-visual attention to improve localization.
@@ -34,6 +40,14 @@
 - **[2026/12/03]** Code is now publicly available.
 - **[2026/12/01]** 🎉 Congratulations! **OmniGround** has been accepted to **AAAI 2027**!
 - **[2026/10]** Paper released on arXiv.
+
+## Method
+
+<p align="center">
+  <a href="assets/figures/method.pdf"><img src="assets/figures/method.png" alt="OmniGround method" width="100%"></a>
+</p>
+
+*TACG jointly aligns temporal attention, predicted timestamps, and ground-truth intervals during post-training.*
 
 ## Release Contents
 
