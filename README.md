@@ -170,17 +170,15 @@ OmniGround/
 
 ## Citation
 
-If you use this code or build on this work, please cite the paper. The BibTeX below identifies the public arXiv version; the paper is accepted at **AAAI 2027**.
+If you use this code or build on this work, please cite our **AAAI 2027** paper. This is an accepted, forthcoming conference citation; volume, pages, and the proceedings DOI will be added when published. The linked arXiv version is available for reading.
 
 ```bibtex
-@misc{chen2026omniground,
+@inproceedings{chen2027omniground,
   title={OmniGround: Strengthening Omni-Modal Temporal Grounding via Attention-Consistency Training},
   author={Chen, Zixuan and Wang, Depeng and Lin, Hao and Xu, Ke and Guo, Ya and Zhu, Huijia and Sun, Tanfeng and Jiang, Xinghao},
-  year={2026},
-  eprint={2610.25929},
-  archivePrefix={arXiv},
-  primaryClass={cs.CV},
-  doi={10.48550/arXiv.2610.25929},
+  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+  year={2027},
+  note={Accepted, to appear},
   url={https://arxiv.org/abs/2610.25929}
 }
 ```

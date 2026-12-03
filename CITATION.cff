@@ -23,11 +23,11 @@ authors:
   - family-names: "Jiang"
     given-names: "Xinghao"
 preferred-citation:
-  type: article
+  type: conference-paper
   title: "OmniGround: Strengthening Omni-Modal Temporal Grounding via Attention-Consistency Training"
-  year: 2026
-  journal: arXiv
-  doi: "10.48550/arXiv.2610.25929"
+  year: 2027
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  notes: "Accepted, to appear"
   url: "https://arxiv.org/abs/2610.25929"
   authors:
     - family-names: "Chen"
