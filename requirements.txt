@@ -1,0 +1,20 @@
+# Training stack recorded in the supplied implementation notes.
+# Install a CUDA-compatible torch build on a Linux GPU server.
+torch==2.8.0
+torchaudio==2.8.0
+transformers==4.57.0
+ms-swift==4.2.0
+deepspeed==0.17.2
+accelerate==1.13.0
+peft==0.15.0
+numpy
+pillow
+opencv-python
+matplotlib
+decord
+qwen-omni-utils
+soundfile
+librosa
+typing-extensions
+# Install flash-attn==2.8.1 separately after torch (--no-build-isolation).
+# Install vLLM in a separate evaluation environment; see README/release notes.

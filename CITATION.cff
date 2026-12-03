@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+type: software
+title: "OmniGround: Strengthening Omni-Modal Temporal Grounding via Attention-Consistency Training"
+license: Apache-2.0
+repository-code: "https://github.com/czx1220/OmniGround"
+url: "https://arxiv.org/abs/2610.25929"
+authors:
+  - family-names: "Chen"
+    given-names: "Zixuan"
+  - family-names: "Wang"
+    given-names: "Depeng"
+  - family-names: "Lin"
+    given-names: "Hao"
+  - family-names: "Xu"
+    given-names: "Ke"
+  - family-names: "Guo"
+    given-names: "Ya"
+  - family-names: "Zhu"
+    given-names: "Huijia"
+  - family-names: "Sun"
+    given-names: "Tanfeng"
+  - family-names: "Jiang"
+    given-names: "Xinghao"
+preferred-citation:
+  type: article
+  title: "OmniGround: Strengthening Omni-Modal Temporal Grounding via Attention-Consistency Training"
+  year: 2026
+  journal: arXiv
+  doi: "10.48550/arXiv.2610.25929"
+  url: "https://arxiv.org/abs/2610.25929"
+  authors:
+    - family-names: "Chen"
+      given-names: "Zixuan"
+    - family-names: "Wang"
+      given-names: "Depeng"
+    - family-names: "Lin"
+      given-names: "Hao"
+    - family-names: "Xu"
+      given-names: "Ke"
+    - family-names: "Guo"
+      given-names: "Ya"
+    - family-names: "Zhu"
+      given-names: "Huijia"
+    - family-names: "Sun"
+      given-names: "Tanfeng"
+    - family-names: "Jiang"
+      given-names: "Xinghao"
